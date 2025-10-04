@@ -1,0 +1,2026 @@
+[
+  {
+    "row_number": "1",
+    "ps_id": "SIH25001",
+    "title": "Smart Community Health Monitoring and Early Warning System for Water-Borne Diseases in Rural Northeast India",
+    "organization": "Ministry of Development of North Eastern Region (MoDoNER)",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "2",
+    "ps_id": "SIH25002",
+    "title": "Smart Tourist Safety Monitoring & Incident Response System using Al, Geo-Fencing, and Blockchain-based Digital ID",
+    "organization": "Ministry of Development of North Eastern Region (MoDoNER)",
+    "category": "Software",
+    "theme": "Travel & Tourism"
+  },
+  {
+    "row_number": "3",
+    "ps_id": "SIH25003",
+    "title": "Low-Cost smart transportation solution for Agri produce from remote farms to nearest motorable road in NER Region",
+    "organization": "Ministry of Development of North Eastern Region (MoDoNER)",
+    "category": "Hardware",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "4",
+    "ps_id": "SIH25004",
+    "title": "lmage based breed recognition for cattle and buffaloes of India",
+    "organization": "Ministry of Fisheries, Animal Husbandry & Dairying",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "5",
+    "ps_id": "SIH25005",
+    "title": "lmage based Animal Type Classification for cattle and buffaloes",
+    "organization": "Ministry of Fisheries, Animal Husbandry & Dairying",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "6",
+    "ps_id": "SIH25006",
+    "title": "Development of a Digital Farm Management Portal for implementing Biosecurity measures in Pig and Poultry Farms",
+    "organization": "Ministry of Fisheries, Animal Husbandry & Dairying",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "7",
+    "ps_id": "SIH25007",
+    "title": "Development of a Digital Farm Management Portal for Monitoring Maximum Residue Limits (MRL) and Antimicrobial Usage (AMU) in Livestock",
+    "organization": "Ministry of Fisheries, Animal Husbandry & Dairying",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "8",
+    "ps_id": "SIH25008",
+    "title": "Disaster Preparedness and Response Education System for Schools and Colleges",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "9",
+    "ps_id": "SIH25009",
+    "title": "Gamified Environmental Education Platform for Schools and Colleges",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "10",
+    "ps_id": "SIH25010",
+    "title": "Smart Crop Advisory System for Small and Marginal Farmers",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "11",
+    "ps_id": "SIH25011",
+    "title": "Smart Curriculum Activity & Attendance App",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "12",
+    "ps_id": "SIH25012",
+    "title": "Automated Attendance System for Rural Schools",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "13",
+    "ps_id": "SIH25013",
+    "title": "Real-Time Public Transport Tracking for Small Cities",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "14",
+    "ps_id": "SIH25014",
+    "title": "Waste Segregation Monitoring System for Urban Local Bodies",
+    "organization": "Government of Punjab",
+    "category": "Hardware",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "15",
+    "ps_id": "SIH25015",
+    "title": "Intelligent Pesticide Sprinkling System Determined by the Infection Level of a Plant",
+    "organization": "Government of Punjab",
+    "category": "Hardware",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "16",
+    "ps_id": "SIH25016",
+    "title": "Automated Student Attendance Monitoring and Analytics System for Colleges",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "17",
+    "ps_id": "SIH25017",
+    "title": "Digital Platform for Centralized Alumni Data Management and Engagement",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "18",
+    "ps_id": "SIH25018",
+    "title": "Telemedicine Access for Rural Healthcare in Nabha",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "19",
+    "ps_id": "SIH25019",
+    "title": "Digital Learning Platform for Rural School Students in Nabha",
+    "organization": "Government of Punjab",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "20",
+    "ps_id": "SIH25020",
+    "title": "Development of indigenous contactless Integrated Track Monitoring Systems (ITMS) for Track Recording on Indian Railways",
+    "organization": "Ministry of Railways",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "21",
+    "ps_id": "SIH25021",
+    "title": "AI based development of Laser based QR Code marking on 'track fittings on Indian Railways'.",
+    "organization": "Ministry of Railways",
+    "category": "Hardware",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "22",
+    "ps_id": "SIH25022",
+    "title": "Maximizing Section Throughput Using Al-Powered Precise Train Traffic Control",
+    "organization": "Ministry of Railways",
+    "category": "Software",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "23",
+    "ps_id": "SIH25023",
+    "title": "AyurSutra- Panchakarma Patient Management and therapy scheduling Software",
+    "organization": "Ministry of Ayush",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "24",
+    "ps_id": "SIH25024",
+    "title": "Comprehensive Cloud-Based Practice Management & Nutrient Analysis Software for Ayurvedic Dietitians, Tailored for Ayurveda-Focused Diet Plans",
+    "organization": "Ministry of Ayush",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "25",
+    "ps_id": "SIH25025",
+    "title": "E tongue for Dravya identification",
+    "organization": "Ministry of Ayush",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "26",
+    "ps_id": "SIH25026",
+    "title": "Develop API code to integrate NAMASTE and or the International Classification of Diseases (ICD-11) via the Traditional Medicine Module 2 (TM2) into existing EMR systems that comply with Electronic Health Record (EHR) Standards for India.",
+    "organization": "Ministry of Ayush",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "27",
+    "ps_id": "SIH25027",
+    "title": "Develop a blockchain-based system for botanical traceability of Ayurvedic herbs, including geo-tagging from the point of collection (farmers/wild collectors) to the final Ayurvedic formulation label.",
+    "organization": "Ministry of Ayush",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "28",
+    "ps_id": "SIH25028",
+    "title": "Smart Classroom & Timetable Scheduler",
+    "organization": "Government of Jharkhand",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "29",
+    "ps_id": "SIH25029",
+    "title": "Authenticity Validator for Academia",
+    "organization": "Government of Jharkhand",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "30",
+    "ps_id": "SIH25030",
+    "title": "Al-Based Crop Recommendation for Farmers",
+    "organization": "Government of Jharkhand",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "31",
+    "ps_id": "SIH25031",
+    "title": "Crowdsourced Civic lssue Reporting and Resolution System",
+    "organization": "Government of Jharkhand",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "32",
+    "ps_id": "SIH25032",
+    "title": "Development of a Smart Digital Platform to Promote Eco & Cultural Tourism in Jharkhand",
+    "organization": "Government of Jharkhand",
+    "category": "Software",
+    "theme": "Travel & Tourism"
+  },
+  {
+    "row_number": "33",
+    "ps_id": "SIH25033",
+    "title": "Al-Based Smart Allocation Engine for PM Internship Scheme",
+    "organization": "Ministry of Corporate Affairs",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "34",
+    "ps_id": "SIH25034",
+    "title": "Al-Based Internship Recommendation Engine for PM Internship Scheme",
+    "organization": "Ministry of Corporate Affairs",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "35",
+    "ps_id": "SIH25035",
+    "title": "Sentiment analysis of comments received through E-consultation module",
+    "organization": "Ministry of Corporate Affairs",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "36",
+    "ps_id": "SIH25036",
+    "title": "Development of Sensor for Detection Of Microplastics",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "37",
+    "ps_id": "SIH25037",
+    "title": "Development of a low-cost camera-based automated beach sand grain size mapping system",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "38",
+    "ps_id": "SIH25038",
+    "title": "Blockchain-Based Blue Carbon Registry and MRV System",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "39",
+    "ps_id": "SIH25039",
+    "title": "Integrated Platform for Crowdsourced Ocean Hazard Reporting and Social Media Analytics",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Software",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "40",
+    "ps_id": "SIH25040",
+    "title": "FloatChat - AI-Powered Conversational Interface for ARGO Ocean Data Discovery and Visualization",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "41",
+    "ps_id": "SIH25041",
+    "title": "AI-Driven Unified Data Platform for Oceanographic, Fisheries, and Molecular\nBiodiversity Insights",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Software",
+    "theme": "Renewable / Sustainable Energy"
+  },
+  {
+    "row_number": "42",
+    "ps_id": "SIH25042",
+    "title": "Identifying Taxonomy and Assessing Biodiversity from eDNA Datasets",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "43",
+    "ps_id": "SIH25043",
+    "title": "Embedded Intelligent Microscopy System for Identification and Counting of Microscopic Marine Organisms",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "44",
+    "ps_id": "SIH25044",
+    "title": "Al-Powered Crop Yield Prediction and Optimization",
+    "organization": "Government of Odisha",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "45",
+    "ps_id": "SIH25045",
+    "title": "Blockchain-Based Supply Chain Transparency for Agricultural Produce",
+    "organization": "Government of Odisha",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "46",
+    "ps_id": "SIH25046",
+    "title": "Smart Waste Segregation and Recycling System",
+    "organization": "Government of Odisha",
+    "category": "Hardware",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "47",
+    "ps_id": "SIH25047",
+    "title": "Disaster Response Drone for Remote Areas",
+    "organization": "Government of Odisha",
+    "category": "Hardware",
+    "theme": "Robotics and Drones"
+  },
+  {
+    "row_number": "48",
+    "ps_id": "SIH25048",
+    "title": "Gamified Learning Platform for Rural Education",
+    "organization": "Government of Odisha",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "49",
+    "ps_id": "SIH25049",
+    "title": "Al-Driven Public Health Chatbot for Disease Awareness",
+    "organization": "Government of Odisha",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "50",
+    "ps_id": "SIH25050",
+    "title": "Smart Traffic Management Systern for Urban Congestion",
+    "organization": "Government of Odisha",
+    "category": "Software",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "51",
+    "ps_id": "SIH25051",
+    "title": "Renewable Energy Monitoring System for Microgrids",
+    "organization": "Government of Odisha",
+    "category": "Hardware",
+    "theme": "Renewable / Sustainable Energy"
+  },
+  {
+    "row_number": "52",
+    "ps_id": "SIH25052",
+    "title": "AR-Based Cultural Heritage Preservation Platform",
+    "organization": "Government of Odisha",
+    "category": "Software",
+    "theme": "Heritage & Culture"
+  },
+  {
+    "row_number": "53",
+    "ps_id": "SIH25053",
+    "title": "Improved Onion storage technology for enhancing shelf life of onions",
+    "organization": "Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",
+    "category": "Hardware",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "54",
+    "ps_id": "SIH25054",
+    "title": "Automated High-Current Short-Circuit Test System for MCB to comply with IEC 60898-1:2015",
+    "organization": "Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "55",
+    "ps_id": "SIH25055",
+    "title": "Automated Specimen Preparation System for testing of Cable samples as per IS 10810 and IS 7098.",
+    "organization": "Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "56",
+    "ps_id": "SIH25056",
+    "title": "To explore new/altermative assaying methods to the fire assay method for testing of gold jewellery and artefacts through non-destructive testing",
+    "organization": "Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "57",
+    "ps_id": "SIH25057",
+    "title": "Automated Compliance Checker for Legal Metrology Declarations on E-Commerce Platforms",
+    "organization": "Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "58",
+    "ps_id": "SIH25058",
+    "title": "Detection and Prevention of Tampering in Weighing and Measuring instruments",
+    "organization": "Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "59",
+    "ps_id": "SIH25059",
+    "title": "Enhancing Student Awareness on difference between Aadhaar linked and Direct Beneficiary Transfer(DBT) enabled Aadhaar seeded bank account.",
+    "organization": "Ministry of Social Justice & Empowerment (MoSJE)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "60",
+    "ps_id": "SIH25060",
+    "title": "Real life solutions for Waste Management.",
+    "organization": "Ministry of Social Justice & Empowerment (MoSJE)",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "61",
+    "ps_id": "SIH25061",
+    "title": "Digitize and Showcase Monasteries of Sikkim for Tourism and Cultural Preservation",
+    "organization": "Government of Sikkim",
+    "category": "Software",
+    "theme": "Travel & Tourism"
+  },
+  {
+    "row_number": "62",
+    "ps_id": "SIH25062",
+    "title": "Implementation of Smart Agriculture for Efficient Cultivation in Hilly Regions",
+    "organization": "Government of Sikkim",
+    "category": "Hardware",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "63",
+    "ps_id": "SIH25063",
+    "title": "Developing a cost effective solution for detecting the breakage of Low Voltage AC Distribution Over Head conductors",
+    "organization": "Government of Kerala",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "64",
+    "ps_id": "SIH25064",
+    "title": "Improving the Renewable Energy hosting capacity in Distribution Feeders improving the Power quality of Distribution network during high RE injection",
+    "organization": "Government of Kerala",
+    "category": "Hardware",
+    "theme": "Renewable / Sustainable Energy"
+  },
+  {
+    "row_number": "65",
+    "ps_id": "SIH25065",
+    "title": "Designing and development of an application for on spot assessment of Roof Top Rain water harvesting and artificial recharge potential and size of the RTRWH and AR.",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "66",
+    "ps_id": "SIH25066",
+    "title": "Development of an Al-driven ChatBOT for INGRES as a virtuall assistant",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "67",
+    "ps_id": "SIH25067",
+    "title": "Proposal for Design and development of application or Heavy Metal Pollution indices",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "68",
+    "ps_id": "SIH25068",
+    "title": "Real time Groundwater resource evaluation using DWLR data",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "69",
+    "ps_id": "SIH25069",
+    "title": "Al-Driven Life Cycle Assessment (LCA) Tool for Advancing Circulanty and Sustainability in Metallurgy and Mining",
+    "organization": "Ministry of Mines",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "70",
+    "ps_id": "SIH25070",
+    "title": "Secure Data Wiping for Trustworthy IT Asset Recycling",
+    "organization": "Ministry of Mines",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "71",
+    "ps_id": "SIH25071",
+    "title": "Al-Based Rockfall Prediction and Alert System for Open-Pit Mines",
+    "organization": "Ministry of Mines",
+    "category": "Software",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "72",
+    "ps_id": "SIH25072",
+    "title": "Design and Implementation of Solar-Powered Dewatering in Mining Operations.",
+    "organization": "Ministry of Mines",
+    "category": "Hardware",
+    "theme": "Renewable / Sustainable Energy"
+  },
+  {
+    "row_number": "73",
+    "ps_id": "SIH25073",
+    "title": "Al-Powered Mobile Platform for Democratizing Sports Talent Assessment",
+    "organization": "Ministry of Youth Affairs and Sports",
+    "category": "Software",
+    "theme": "Fitness & Sports"
+  },
+  {
+    "row_number": "74",
+    "ps_id": "SIH25074",
+    "title": "AI-Powered Personal Farming Assistant for Kerala Farmers",
+    "organization": "Government of Kerala",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "75",
+    "ps_id": "SIH25075",
+    "title": "Gamified Platform to Promote Sustainable Farming Practices",
+    "organization": "Government of Kerala",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "76",
+    "ps_id": "SIH25076",
+    "title": "AI-Based Farmer Query Support and Advisory System",
+    "organization": "Government of Kerala",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "77",
+    "ps_id": "SIH25077",
+    "title": "A hardware that can detect and prevent unauthorized use of electric fences",
+    "organization": "Government of Kerala",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "78",
+    "ps_id": "SIH25079",
+    "title": "Software other than a circuit breaker that can be used to detect and turn off LT lines when the line breaks",
+    "organization": "Government of Kerala",
+    "category": "Software",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "79",
+    "ps_id": "SIH25080",
+    "title": "Document Overload at Kochi Metro Rail Limited (KMRL)-An automated solution",
+    "organization": "Government of Kerala",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "80",
+    "ps_id": "SIH25081",
+    "title": "AI-Driven Train Induction Planning & Scheduling for Kochi Metro Rail Limited (KMRL)",
+    "organization": "Government of Kerala",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "81",
+    "ps_id": "SIH25082",
+    "title": "Development of a travel related software app that can be installed on mobile phones that could capture trip related information",
+    "organization": "Government of Kerala",
+    "category": "Software",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "82",
+    "ps_id": "SIH25083",
+    "title": "Digital Health Record Management System for migrant workers in Kerala aligned with sustainable development goals.",
+    "organization": "Government of Kerala",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "83",
+    "ps_id": "SIH25084",
+    "title": "Earthquake stabilised dialysis system for patient safety during seismic events.",
+    "organization": "Government of Kerala",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "84",
+    "ps_id": "SIH25085",
+    "title": "Solution for NON-REVENUE LOSS IN WATER SUPPLY\nSolution to improve AWARENESS IN WATER CONSERVATION\nTREATMENT OF WASTE WATER AND REUSE FOR DOMESTIC PURPOSES",
+    "organization": "Government of Kerala",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "85",
+    "ps_id": "SIH25090",
+    "title": "GREY WATER MANAGEMENT AND REUSE WET LAND MANAGEMENT\nWATER CONSERVATION",
+    "organization": "Government of Kerala",
+    "category": "Hardware",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "86",
+    "ps_id": "SIH25091",
+    "title": "AI-Based Timetable Generation System aligned with NEP 2020 for Multidisciplinary Education Structures",
+    "organization": "Government of Jammu and Kashmir",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "87",
+    "ps_id": "SIH25092",
+    "title": "Development of a Digital Mental Health and Psychological Support System for Students in Higher Education",
+    "organization": "Government of Jammu and Kashmir",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "88",
+    "ps_id": "SIH25093",
+    "title": "Centralised Digital Platform for Comprehensive student activity record in HEIs",
+    "organization": "Government of Jammu and Kashmir",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "89",
+    "ps_id": "SIH25094",
+    "title": "One-Stop Personalized Career & Education Advisor",
+    "organization": "Government of Jammu and Kashmir",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "90",
+    "ps_id": "SIH25095",
+    "title": "Research and redesign a sport equipment commonly found in sport industry and utilize Fusion software to reimagine its design. Students can use Fusion Features such as Generative Design, Topology Optimization, Additive Build etc. The redesigned component should showcase innovation, enhanced functionality, and improved efficiency, all while being optimized for 3D printing.",
+    "organization": "Autodesk",
+    "category": "Hardware",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "91",
+    "ps_id": "SIH25096",
+    "title": "• Students are supposed to use Fusion software to generate NC code with machine details & tool library for any industrial component.\n• Students should possess technical skills in areas such as CAD/CAM software, G-code programming, toolpath optimization, and machining fundamentals. Additionally, their project ideas should demonstrate a viable solution to a real-world problem, ensuring feasibility and practicality in implementation.",
+    "organization": "Autodesk",
+    "category": "Hardware",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "92",
+    "ps_id": "SIH25097",
+    "title": "Research and develop a design on autonomous small precision focused machine for planting crops or weeding.",
+    "organization": "Autodesk",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "93",
+    "ps_id": "SIH25098",
+    "title": "Students are tasked with designing a 4-story commercial office building using Revit Architecture and  Revit Structure , ensuring effective integration between architectural and structural models in a BIM environment.(The size of the plot can be assumed by the students, all the dimensions wherever necessary can be assumed by students in mm units.)",
+    "organization": "Autodesk",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "94",
+    "ps_id": "SIH25099",
+    "title": "AI-powered monitoring of crop health, soil condition, and pest risks using multispectral/hyperspectral\nimaging and sensor data.",
+    "organization": "MathWorks India Pvt. Ltd.",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "95",
+    "ps_id": "SIH25100",
+    "title": "Accelerating High-Fidelity Road Network Modeling for Indian Traffic\nSimulations.",
+    "organization": "MathWorks India Pvt. Ltd.",
+    "category": "Software",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "96",
+    "ps_id": "SIH25101",
+    "title": "Remote classroom for rural colleges",
+    "organization": "Government of Rajasthan",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "97",
+    "ps_id": "SIH25102",
+    "title": "AI-based drop-out prediction and counseling system",
+    "organization": "Government of Rajasthan",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "98",
+    "ps_id": "SIH25103",
+    "title": "ERP-based Integrated Student Management system",
+    "organization": "Government of Rajasthan",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "99",
+    "ps_id": "SIH25104",
+    "title": "Language Agnostic Chatbot",
+    "organization": "Government of Rajasthan",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "100",
+    "ps_id": "SIH25105",
+    "title": "Hybrid Renewable Energy Generation Solution",
+    "organization": "Government of Rajasthan",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "101",
+    "ps_id": "SIH25106",
+    "title": "Internship/Industrial Training with Placement Opportunity",
+    "organization": "Government of Rajasthan",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "102",
+    "ps_id": "SIH25107",
+    "title": "Develop computer programs (in any language, preferably Python) to identify the design principles behind the Kolam designs and recreate the kolams.",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Heritage & Culture"
+  },
+  {
+    "row_number": "103",
+    "ps_id": "SIH25108",
+    "title": "Development of AI-powered FRA Atlas and WebGIS-based Decision Support System (DSS) for Integrated Monitoring of Forest Rights Act (FRA) Implementation.\n (States to be concentrated: Madhya Pradesh, Tripura , Odisha, Telangana)",
+    "organization": "Ministry of Tribal Affairs(MoTA)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "104",
+    "ps_id": "SIH25109",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Agriculture, FoodTech & Rural Development",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "105",
+    "ps_id": "SIH25110",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Blockchain & Cybersecurity",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "106",
+    "ps_id": "SIH25111",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Clean & Green Technology",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "107",
+    "ps_id": "SIH25112",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Fitness & Sports",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Fitness & Sports"
+  },
+  {
+    "row_number": "108",
+    "ps_id": "SIH25113",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Heritage & Culture",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Heritage & Culture"
+  },
+  {
+    "row_number": "109",
+    "ps_id": "SIH25114",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - MedTech / BioTech / HealthTech",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "110",
+    "ps_id": "SIH25115",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Miscellaneous",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "111",
+    "ps_id": "SIH25116",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Renewable & Sustainable Energy",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Renewable / Sustainable Energy"
+  },
+  {
+    "row_number": "112",
+    "ps_id": "SIH25117",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Robotics and Drones",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Robotics and Drones"
+  },
+  {
+    "row_number": "113",
+    "ps_id": "SIH25118",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Automation",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "114",
+    "ps_id": "SIH25119",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Vehicles",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Smart Vehicles"
+  },
+  {
+    "row_number": "115",
+    "ps_id": "SIH25120",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Travel & Tourism",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Travel & Tourism"
+  },
+  {
+    "row_number": "116",
+    "ps_id": "SIH25121",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Transportation & Logistics",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "117",
+    "ps_id": "SIH25122",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Disaster Management",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "118",
+    "ps_id": "SIH25123",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Education",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "119",
+    "ps_id": "SIH25124",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Toys & Games",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Toys & Games"
+  },
+  {
+    "row_number": "120",
+    "ps_id": "SIH25125",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Space Technology",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "121",
+    "ps_id": "SIH25126",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Agriculture, FoodTech & Rural Development",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "122",
+    "ps_id": "SIH25127",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Blockchain & Cybersecurity",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "123",
+    "ps_id": "SIH25128",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Clean & Green Technology",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "124",
+    "ps_id": "SIH25129",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Fitness & Sports",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Fitness & Sports"
+  },
+  {
+    "row_number": "125",
+    "ps_id": "SIH25130",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Heritage & Culture",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Heritage & Culture"
+  },
+  {
+    "row_number": "126",
+    "ps_id": "SIH25131",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - MedTech / BioTech / HealthTech",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "127",
+    "ps_id": "SIH25132",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Miscellaneous",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "128",
+    "ps_id": "SIH25133",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Renewable & Sustainable Energy",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Renewable / Sustainable Energy"
+  },
+  {
+    "row_number": "129",
+    "ps_id": "SIH25134",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Robotics and Drones",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Robotics and Drones"
+  },
+  {
+    "row_number": "130",
+    "ps_id": "SIH25135",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Automation",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "131",
+    "ps_id": "SIH25136",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Vehicles",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Smart Vehicles"
+  },
+  {
+    "row_number": "132",
+    "ps_id": "SIH25137",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Travel & Tourism",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Travel & Tourism"
+  },
+  {
+    "row_number": "133",
+    "ps_id": "SIH25138",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Transportation & Logistics",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "134",
+    "ps_id": "SIH25139",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Disaster Management",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "135",
+    "ps_id": "SIH25140",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Education",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "136",
+    "ps_id": "SIH25141",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Toys & Games",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Toys & Games"
+  },
+  {
+    "row_number": "137",
+    "ps_id": "SIH25142",
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat - Space Technology",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "138",
+    "ps_id": "SIH25143",
+    "title": "Real-time based pressure measurement device to optimize orthotic design and patient outcomes.",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "139",
+    "ps_id": "SIH25144",
+    "title": "Smart Foldable Aluminium Axillary Crutch with IoT Integration for Enhanced Mobility and Rehabilitation",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "140",
+    "ps_id": "SIH25145",
+    "title": "Development of a Smart Blind Stick for Enhanced Mobility and Safety of Visually Impaired Persons",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "141",
+    "ps_id": "SIH25146",
+    "title": "Development of an Affordable and Functional Upper Limb Prosthetic Terminal Device for Partial Hand Amputees",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "142",
+    "ps_id": "SIH25147",
+    "title": "Compact and Portable Soft Insert Contouring Device for 3D-Printed Prosthetic Sockets",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "143",
+    "ps_id": "SIH25148",
+    "title": "Dextra: switch-controlled wrist-hand orthosis for enhanced functional independence",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "144",
+    "ps_id": "SIH25149",
+    "title": "Loan Utilization Tracking via Mobile",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "145",
+    "ps_id": "SIH25150",
+    "title": "Beneficiary Credit Scoring with Income Verification Layer for\nDirect Digital Lending",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "146",
+    "ps_id": "SIH25151",
+    "title": "Identification of Infrastructure, Amenities, and Service Gaps in SC-Majority Villages for Adarsh Gram Declaration",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "147",
+    "ps_id": "SIH25152",
+    "title": "Digital Mechanism for Beneficiary Identification under Grant-\nin-Aid (GIA) Component",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "148",
+    "ps_id": "SIH25153",
+    "title": "Mapping of Implementing and Executing Agencies across PM-\nAJAY Components",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "149",
+    "ps_id": "SIH25154",
+    "title": "Modalities for implementation of Direct Benefit Transfer (DBT) under\nCentrally Sponsored Scheme for effective implemenation of PCR Act and PoA Act.",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "150",
+    "ps_id": "SIH25155",
+    "title": "Transliterations tool for street signs",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Heritage & Culture"
+  },
+  {
+    "row_number": "151",
+    "ps_id": "SIH25156",
+    "title": "Instruments in observational Astronomy",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Heritage & Culture"
+  },
+  {
+    "row_number": "152",
+    "ps_id": "SIH25157",
+    "title": "Identify the mudras in Bharatiya natya forms",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "153",
+    "ps_id": "SIH25158",
+    "title": "Chandas Identifier",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "154",
+    "ps_id": "SIH25159",
+    "title": "Real-Time AI/ML-Based Phishing Detection and Prevention System.",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "155",
+    "ps_id": "SIH25160",
+    "title": "AI-Driven Next-Generation Firewall for Dynamic Threat Detection and Zero Trust Implementation",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "156",
+    "ps_id": "SIH25161",
+    "title": "Mitigating National Security Risks Posed by Large Language Models (LLMs) in AI-Driven Malign Information Operations",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "157",
+    "ps_id": "SIH25162",
+    "title": "Automated Optical Inspection (AOI) based IC marking to identify fake marking",
+    "organization": "Bharat Electronics Limited(BEL)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "158",
+    "ps_id": "SIH25163",
+    "title": "Self-Healing Computing Elements",
+    "organization": "Bharat Electronics Limited(BEL)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "159",
+    "ps_id": "SIH25164",
+    "title": "Designing an Efficient Algorithm for Coordinated Swarm Engagement among Autonomous Drones aiming to neutralize an adversarial drone swarm.",
+    "organization": "Bharat Electronics Limited(BEL)",
+    "category": "Software",
+    "theme": "Robotics and Drones"
+  },
+  {
+    "row_number": "160",
+    "ps_id": "SIH25165",
+    "title": "Temple & Pilgrimage Crowd Management (Somnath, Dwarka, Ambaji, Pavagadh)",
+    "organization": "Government of Gujarat",
+    "category": "Software",
+    "theme": "Heritage & Culture"
+  },
+  {
+    "row_number": "161",
+    "ps_id": "SIH25166",
+    "title": "Smart Sabarmati Riverfront & Urban Water Bodies",
+    "organization": "Government of Gujarat",
+    "category": "Hardware",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "162",
+    "ps_id": "SIH25167",
+    "title": "AI and IoT Powered Intelligent System for Real Time Elephant Movement Detection\nand Prevention of Human-Elephant Conflict (HEC) in Chhattisgarh State",
+    "organization": "Government of Chhattisgarh",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "163",
+    "ps_id": "SIH25168",
+    "title": "Enhancing farmer productivity through innovative technology solutions",
+    "organization": "Ministry of Agriculture & Farmers Welfare (MoA&FW)",
+    "category": "Software",
+    "theme": "Agriculture, FoodTech & Rural Development"
+  },
+  {
+    "row_number": "164",
+    "ps_id": "SIH25169",
+    "title": "LunaBot: Autonomous Navigation of Robot for Lunar Habitats",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "165",
+    "ps_id": "SIH25170",
+    "title": "Enhancing OpenAI’s GPT-OSS with Multimodal Vision Capabilities extensible to ISRO EO Data",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "166",
+    "ps_id": "SIH25171",
+    "title": "Optical-Guided Super-Resolution for Thermal IR Imagery",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "167",
+    "ps_id": "SIH25172",
+    "title": "Transformer based end-to-end Web Application Firewall (WAF) pipeline",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "168",
+    "ps_id": "SIH25173",
+    "title": "Conversational SIEM Assistant for Investigation and Automated Threat Reporting using NLP",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "169",
+    "ps_id": "SIH25174",
+    "title": "Neural Net based Android Application for Real-Time Fish Catch Identification, Health, and Volume Estimation",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "170",
+    "ps_id": "SIH25175",
+    "title": "MAITRI : An AI Assistant for Psychological & Physical Well-Being of Astronauts",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "171",
+    "ps_id": "SIH25176",
+    "title": "To develop AI/ML based models to predict time-varying patterns of the error build up between uploaded and modelled values of both satellite clock and ephemeris parameters of navigation satellites",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "172",
+    "ps_id": "SIH25177",
+    "title": "Use of measurements from the mobile phones (low cost preferred) to provide a safe autonomous navigation on the roads",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Smart Vehicles"
+  },
+  {
+    "row_number": "173",
+    "ps_id": "SIH25178",
+    "title": "Short term forecast of gaseous air pollutants (ground-level O3 and NO2) using satellite and reanalysis data",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "174",
+    "ps_id": "SIH25179",
+    "title": "Quantum Secure Email Client Application",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "175",
+    "ps_id": "SIH25180",
+    "title": "AI/ML based Auto Evaluation of R&D proposals received at NaCCER, CMPDI Ranchi",
+    "organization": "Ministry of Coal (MoC)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "176",
+    "ps_id": "SIH25181",
+    "title": "Intelligent Mobile Safety Companion for Mine Workers",
+    "organization": "Ministry of Coal (MoC)",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "177",
+    "ps_id": "SIH25182",
+    "title": "Smart PPE Compliance Monitoring and Reporting System for Underground Coal Mines",
+    "organization": "Ministry of Coal (MoC)",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "178",
+    "ps_id": "SIH25183",
+    "title": "AI enabled cyber incident & safety web portal for defence.",
+    "organization": "Ministry of Defence (MoD)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "179",
+    "ps_id": "SIH25184",
+    "title": "Secure closed group communication platform over exisiting public mobile communication networks for defence personnal and families.",
+    "organization": "Ministry of Defence (MoD)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "180",
+    "ps_id": "SIH25185",
+    "title": "Al-Powered DPR Quality Assessment and Risk Prediction System for MDoNER",
+    "organization": "Ministry of Development of North Eastern Region (MoDoNER)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "181",
+    "ps_id": "SIH25186",
+    "title": "Design of a Sustainable, Low-Cost Geocell Road System for Landslide-Prone Rural Areas in North East India",
+    "organization": "Ministry of Development of North Eastern Region (MoDoNER)",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "182",
+    "ps_id": "SIH25187",
+    "title": "Hot metal and Steel Ladle Tracking by auto capturing the\nLadle numbers and display its location",
+    "organization": "Ministry of Steel (MoS)",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "183",
+    "ps_id": "SIH25188",
+    "title": "Torpedo Ladle Container Position feedback and subsequent\ncontrol of over tilting based on TLC balance Hot metal",
+    "organization": "Ministry of Steel (MoS)",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "184",
+    "ps_id": "SIH25189",
+    "title": "AI-Based Dynamic Contact Resistance Measurement (DCRM) Analysis for EHV Circuit Breakers",
+    "organization": "Ministry of Power (MoP)",
+    "category": "Software",
+    "theme": "Renewable / Sustainable Energy"
+  },
+  {
+    "row_number": "185",
+    "ps_id": "SIH25190",
+    "title": "AI-Driven Frequency Response Analysis for Transformer Diagnostics via Unified Multi-Format Software",
+    "organization": "Ministry of Power (MoP)",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "186",
+    "ps_id": "SIH25191",
+    "title": "Development of AI/ML enabled Digital Twin for EHV 400/220 kV Substation",
+    "organization": "Ministry of Power (MoP)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "187",
+    "ps_id": "SIH25192",
+    "title": "Predicting Project Costs and Timeline",
+    "organization": "Ministry of Power (MoP)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "188",
+    "ps_id": "SIH25193",
+    "title": "Forecasting materials demand with machine learning for supply chain planning, procurement, and inventory optimization.",
+    "organization": "Ministry of Power (MoP)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "189",
+    "ps_id": "SIH25194",
+    "title": "Intelligent Recommendation System for Personalized Individual Development Plans (IDPs)",
+    "organization": "Ministry of Power (MoP)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "190",
+    "ps_id": "SIH25195",
+    "title": "Smart Helpdesk Ticketing Solution for IT Services",
+    "organization": "Ministry of Power (MoP)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "191",
+    "ps_id": "SIH25196",
+    "title": "Surveillance during extreme weather condition",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "192",
+    "ps_id": "SIH25197",
+    "title": "Al and ML enabled video analysis and interpretation",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "193",
+    "ps_id": "SIH25198",
+    "title": "AI-based UFDR (Universal Forensic Extraction Device Report) Analysis Tool",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "194",
+    "ps_id": "SIH25199",
+    "title": "AI-Powered Personalized Learning Path Generator",
+    "organization": "Ministry of Skill Development and Entrepreneurship (MSDE)",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "195",
+    "ps_id": "SIH25200",
+    "title": "Blockchain-Based Skill Credentialing System",
+    "organization": "Ministry of Skill Development and Entrepreneurship (MSDE)",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "196",
+    "ps_id": "SIH25201",
+    "title": "IoT & AI-Enabled Skill Training Equipment monitoring",
+    "organization": "Ministry of Skill Development and Entrepreneurship (MSDE)",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "197",
+    "ps_id": "SIH25202",
+    "title": "Micro-Credential Aggregator Platform",
+    "organization": "Ministry of Skill Development and Entrepreneurship (MSDE)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "198",
+    "ps_id": "SIH25203",
+    "title": "AI-Powered Multilingual Content Localization\nEngine for Skill Courses",
+    "organization": "Ministry of Skill Development and Entrepreneurship (MSDE)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "199",
+    "ps_id": "SIH25204",
+    "title": "Robotic Floating Hyperspectral Radiometer Platform for Monitoring Chlorophyll and Plastic Pollution in Aquatic Environments",
+    "organization": "Ministry of Earth Sciences (MoES)",
+    "category": "Hardware",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "200",
+    "ps_id": "SIH25205",
+    "title": "Cybersecurity Framework for Rural Digital Banking",
+    "organization": "Government of Odisha",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "201",
+    "ps_id": "SIH25206",
+    "title": "Application of EHS Simba drills for a safer, faster, and more efficient alternative to conventional pneumatic drilling in underground mining.",
+    "organization": "Ministry of Mines",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "202",
+    "ps_id": "SIH25207",
+    "title": "Prashiskshan - An app for Academia Industry Interface",
+    "organization": "Government of Jammu and Kashmir",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "203",
+    "ps_id": "SIH25208",
+    "title": "Design and develop an Al/ML-based Decision Support System for optimizing rake formation strategies for SAIL, with the initial implementation focused on movements from Bokaro Steel Plant to CMO stockyards and customer locations.",
+    "organization": "Ministry of Steel (MoS)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "204",
+    "ps_id": "SIH25209",
+    "title": "Al-Enabled Logistics Optimizer for Cost-Optimal Vessel Scheduling and Port-Plant Linkage in Steel Supply Chain",
+    "organization": "Ministry of Steel (MoS)",
+    "category": "Software",
+    "theme": "Transportation & Logistics"
+  },
+  {
+    "row_number": "205",
+    "ps_id": "SIH25210",
+    "title": "Efficient Energy use in Iron Ore Mining Operations",
+    "organization": "Ministry of Steel (MoS)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "206",
+    "ps_id": "SIH25211",
+    "title": "Development of a Virtual Reality (VR) Simulator for\nTraining in Chemical Disaster Response",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "207",
+    "ps_id": "SIH25212",
+    "title": "Structural Stability Assessment Tool for Collapsed\nStructures",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "208",
+    "ps_id": "SIH25213",
+    "title": "Integrated Wearable Device for Real-Time\nMonitoring of Vital Parameters, Gas Exposure, and Fatigue",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "209",
+    "ps_id": "SIH25214",
+    "title": "Development of Radar-Based Living Person\nDetection System for Use Under the Rubble",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "210",
+    "ps_id": "SIH25215",
+    "title": "Low-Cost Decentralized Smart Air Purification & Monitoring System for Delhi-NCR",
+    "organization": "AICTE",
+    "category": "Hardware",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "211",
+    "ps_id": "SIH25216",
+    "title": "AI-Driven Pollution Source Identification, Forecasting & Policy Dashboard for Delhi-NCR",
+    "organization": "AICTE",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "212",
+    "ps_id": "SIH25217",
+    "title": "Cognitive Opportunistic LEO-PNT Receiver System",
+    "organization": "Ministry of Defence (MoD)",
+    "category": "Hardware",
+    "theme": "Space Technology"
+  },
+  {
+    "row_number": "213",
+    "ps_id": "SIH25218",
+    "title": "Screening Tool for Early Detection of Neurological Conditions",
+    "organization": "Ministry of Science and Technology",
+    "category": "Hardware",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "214",
+    "ps_id": "SIH25219",
+    "title": "Mobile-based EHR Companion for ASHA Workers in Low-Internet Areas",
+    "organization": "Ministry of Science and Technology",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "215",
+    "ps_id": "SIH25220",
+    "title": "Digital Contact Tracing and Screening Tool for MDR Pathogens in Hospitals",
+    "organization": "Ministry of Science and Technology",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "216",
+    "ps_id": "SIH25221",
+    "title": "VR + Eye-Tracking Solution to Capture Customer Reactions for EV Product Design",
+    "organization": "Ministry of Science and Technology",
+    "category": "Hardware",
+    "theme": "Smart Vehicles"
+  },
+  {
+    "row_number": "217",
+    "ps_id": "SIH25222",
+    "title": "Digital Twin for CO₂ Capture in Urban Settings",
+    "organization": "Ministry of Science and Technology",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "218",
+    "ps_id": "SIH25223",
+    "title": "Rare-Earth-Free High-Efficiency Motors",
+    "organization": "Ministry of Science and Technology",
+    "category": "Hardware",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "219",
+    "ps_id": "SIH25224",
+    "title": "Stealth Coating for Defense Assets",
+    "organization": "Ministry of Science and Technology",
+    "category": "Hardware",
+    "theme": "Robotics and Drones"
+  },
+  {
+    "row_number": "220",
+    "ps_id": "SIH25225",
+    "title": "Low-Cost Hydrogen Storage Cylinder",
+    "organization": "Ministry of Science and Technology",
+    "category": "Hardware",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "221",
+    "ps_id": "SIH25226",
+    "title": "AI Tool for Early-Stage Dementia Detection",
+    "organization": "Ministry of Science and Technology",
+    "category": "Software",
+    "theme": "MedTech / BioTech / HealthTech"
+  },
+  {
+    "row_number": "222",
+    "ps_id": "SIH25227",
+    "title": "Cloudburst Early Warning and Alarm System",
+    "organization": "Ministry of Science and Technology",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "223",
+    "ps_id": "SIH25228",
+    "title": "Cryptocurrency address collection and categorization system",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "224",
+    "ps_id": "SIH25229",
+    "title": "Identification of URL based attacks from IP data",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "225",
+    "ps_id": "SIH25230",
+    "title": "Identification and protection of Virtual Network Computing (VNC) based data exfiltration attacks.",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "226",
+    "ps_id": "SIH25231",
+    "title": "Design and build a multimodel Retrieval-Augmented Generation (RAG) system leveraging a Large Language Model (LLM) for OFFLINE mode that can ingest, index, and query diverse data formats such as DOC, PDF, Images and voice recordings within a unified semantic retrieval framework",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "227",
+    "ps_id": "SIH25232",
+    "title": "Detection of Open Crust Mining Activity and 3D visualization",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "228",
+    "ps_id": "SIH25233",
+    "title": "Automated Vulnerability Assessment and Penetration Testing tool for CCTV cameras & DVRs",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "229",
+    "ps_id": "SIH25234",
+    "title": "Centralized Vulnerability Detection and Intelligent Query Interface",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "230",
+    "ps_id": "SIH25235",
+    "title": "Portable log analysis tool for isolated network.",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "231",
+    "ps_id": "SIH25236",
+    "title": "Application software to obfuscate the object file using Low Level Virtual Machine (LLVM)",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "232",
+    "ps_id": "SIH25237",
+    "title": "Multi-Platform System Hardening Tool",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "233",
+    "ps_id": "SIH25238",
+    "title": "Development of Threat rules in ELK Stack (Elasticsearch, Logstash, and Kibana) for detecting Advanced Persistent Threats (APTs).",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "234",
+    "ps_id": "SIH25239",
+    "title": "AI/ML-Based Identification of Cryptographic Primitives and Protocols in Multi-Architecture Firmware Binaries",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "235",
+    "ps_id": "SIH25240",
+    "title": "AI/ML based text-to-text machine translation from Nepalese and Sinhalese to English",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "category": "Software",
+    "theme": "Heritage & Culture"
+  },
+  {
+    "row_number": "236",
+    "ps_id": "SIH25241",
+    "title": "Empowering Gram Panchayats to manage daily Operation & Maintenance (O&M) of Rural Piped Water Supply Systems using low-cost digital tools for routine monitoring.",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Software",
+    "theme": "Clean & Green Technology"
+  },
+  {
+    "row_number": "237",
+    "ps_id": "SIH25242",
+    "title": "Deep learning based ALM (Audio Language Model), which Listen, Think, and Understand the speech and non-speech\nTogether.",
+    "organization": "Ministry of Defence (MoD)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "238",
+    "ps_id": "SIH25243",
+    "title": "AI-Based Underwater Image Enhancement System\nfor Increased Maritime Security.",
+    "organization": "Ministry of Defence (MoD)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "239",
+    "ps_id": "SIH25244",
+    "title": "User and Entity Behaviour Analytics (UEBA) for\ninternal threat identification",
+    "organization": "Ministry of Defence (MoD)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "240",
+    "ps_id": "SIH25245",
+    "title": "Automated Comprehensive Technology\nIntelligence and Forecasting Platform",
+    "organization": "Ministry of Defence (MoD)",
+    "category": "Software",
+    "theme": "Smart Automation"
+  },
+  {
+    "row_number": "241",
+    "ps_id": "SIH25246",
+    "title": "Develop a real-time closed captioning solution with simplified captions in multiple Indian languages for accessibility and inclusivity of Deaf and hard-of-hearing individuals.",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "242",
+    "ps_id": "SIH25247",
+    "title": "Sign Language Capture and Illustration System with Sensor Integration",
+    "organization": "Ministry of Social Justice & Empowerment(MoSJE)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "243",
+    "ps_id": "SIH25248",
+    "title": "Development of a mobile application for secure water level data collection from rivers using image processing.",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "244",
+    "ps_id": "SIH25249",
+    "title": "Development of a floating sensor based system for automatic reading and transmission of water levels in the rivers.",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Hardware",
+    "theme": "Disaster Management"
+  },
+  {
+    "row_number": "245",
+    "ps_id": "SIH25250",
+    "title": "Government offices often suffer from low levels of \nproductivity at the organizational, team and individual levels,\nbut there are no online tools to set goals/ objectives, define\nand benchmark success parameters, track progress and\ncalculate productivity levels at the aforesaid 3 levels. To\naddress this management gap and improve productivity and\nemployee engagement in government offices a suitable\nonline tool/ module should be developed under the e-Office platform.",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Software",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "246",
+    "ps_id": "SIH25251",
+    "title": "Namami Gange Smart River Water Quality Surveillance Sampling System with UAVs",
+    "organization": "Ministry of Jal Shakti (MoJS)",
+    "category": "Hardware",
+    "theme": "Robotics and Drones"
+  },
+  {
+    "row_number": "247",
+    "ps_id": "SIH25252",
+    "title": "Unified Education Interface",
+    "organization": "Ministry of Education (MoE)",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "248",
+    "ps_id": "SIH25253",
+    "title": "AI based analysis and performance indicators based on historical data for academic\ninstitutions approval processes at UGC and AICTE.",
+    "organization": "Ministry of Education (MoE)",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "249",
+    "ps_id": "SIH25254",
+    "title": "Retrieval of data from large databases of regulations, policies, projects, rules, schemes\nof higher education department.",
+    "organization": "Ministry of Education (MoE)",
+    "category": "Software",
+    "theme": "Smart Education"
+  },
+  {
+    "row_number": "250",
+    "ps_id": "SIH25255",
+    "title": "Hand held Radio set having Satellite Personal Tracking System.",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Hardware",
+    "theme": "Miscellaneous"
+  },
+  {
+    "row_number": "251",
+    "ps_id": "SIH25256",
+    "title": "Portable Indigenous Anti Drone Solution to counter threats from enemy aerial objects",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Hardware",
+    "theme": "Robotics and Drones"
+  },
+  {
+    "row_number": "252",
+    "ps_id": "SIH25257",
+    "title": "Development of a Predictive Analytics Framework for Cybercrime Complaints to Forecast Likely Cash Withdrawal Locations in Advance, Enabling Generation of Actionable Intelligence for Timely and Proactive Cybercrime Intervention.",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Software",
+    "theme": "Blockchain & Cybersecurity"
+  },
+  {
+    "row_number": "253",
+    "ps_id": "SIH25258",
+    "title": "Real-Time Monitoring System for Disaster Management Trainings",
+    "organization": "Ministry of Home Affairs (MHA)",
+    "category": "Software",
+    "theme": "Disaster Management"
+  }
+]

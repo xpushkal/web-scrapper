@@ -1,0 +1,287 @@
+row_number,ps_id,title,organization,category,theme
+1,SIH25001,Smart Community Health Monitoring and Early Warning System for Water-Borne Diseases in Rural Northeast India,Ministry of Development of North Eastern Region (MoDoNER),Software,MedTech / BioTech / HealthTech
+2,SIH25002,"Smart Tourist Safety Monitoring & Incident Response System using Al, Geo-Fencing, and Blockchain-based Digital ID",Ministry of Development of North Eastern Region (MoDoNER),Software,Travel & Tourism
+3,SIH25003,Low-Cost smart transportation solution for Agri produce from remote farms to nearest motorable road in NER Region,Ministry of Development of North Eastern Region (MoDoNER),Hardware,Transportation & Logistics
+4,SIH25004,lmage based breed recognition for cattle and buffaloes of India,"Ministry of Fisheries, Animal Husbandry & Dairying",Software,"Agriculture, FoodTech & Rural Development"
+5,SIH25005,lmage based Animal Type Classification for cattle and buffaloes,"Ministry of Fisheries, Animal Husbandry & Dairying",Software,"Agriculture, FoodTech & Rural Development"
+6,SIH25006,Development of a Digital Farm Management Portal for implementing Biosecurity measures in Pig and Poultry Farms,"Ministry of Fisheries, Animal Husbandry & Dairying",Software,"Agriculture, FoodTech & Rural Development"
+7,SIH25007,Development of a Digital Farm Management Portal for Monitoring Maximum Residue Limits (MRL) and Antimicrobial Usage (AMU) in Livestock,"Ministry of Fisheries, Animal Husbandry & Dairying",Software,"Agriculture, FoodTech & Rural Development"
+8,SIH25008,Disaster Preparedness and Response Education System for Schools and Colleges,Government of Punjab,Software,Disaster Management
+9,SIH25009,Gamified Environmental Education Platform for Schools and Colleges,Government of Punjab,Software,Smart Education
+10,SIH25010,Smart Crop Advisory System for Small and Marginal Farmers,Government of Punjab,Software,"Agriculture, FoodTech & Rural Development"
+11,SIH25011,Smart Curriculum Activity & Attendance App,Government of Punjab,Software,Smart Education
+12,SIH25012,Automated Attendance System for Rural Schools,Government of Punjab,Software,Smart Education
+13,SIH25013,Real-Time Public Transport Tracking for Small Cities,Government of Punjab,Software,Transportation & Logistics
+14,SIH25014,Waste Segregation Monitoring System for Urban Local Bodies,Government of Punjab,Hardware,Clean & Green Technology
+15,SIH25015,Intelligent Pesticide Sprinkling System Determined by the Infection Level of a Plant,Government of Punjab,Hardware,"Agriculture, FoodTech & Rural Development"
+16,SIH25016,Automated Student Attendance Monitoring and Analytics System for Colleges,Government of Punjab,Software,Smart Education
+17,SIH25017,Digital Platform for Centralized Alumni Data Management and Engagement,Government of Punjab,Software,Smart Education
+18,SIH25018,Telemedicine Access for Rural Healthcare in Nabha,Government of Punjab,Software,MedTech / BioTech / HealthTech
+19,SIH25019,Digital Learning Platform for Rural School Students in Nabha,Government of Punjab,Software,Smart Education
+20,SIH25020,Development of indigenous contactless Integrated Track Monitoring Systems (ITMS) for Track Recording on Indian Railways,Ministry of Railways,Hardware,Smart Automation
+21,SIH25021,AI based development of Laser based QR Code marking on 'track fittings on Indian Railways'.,Ministry of Railways,Hardware,Transportation & Logistics
+22,SIH25022,Maximizing Section Throughput Using Al-Powered Precise Train Traffic Control,Ministry of Railways,Software,Transportation & Logistics
+23,SIH25023,AyurSutra- Panchakarma Patient Management and therapy scheduling Software,Ministry of Ayush,Software,MedTech / BioTech / HealthTech
+24,SIH25024,"Comprehensive Cloud-Based Practice Management & Nutrient Analysis Software for Ayurvedic Dietitians, Tailored for Ayurveda-Focused Diet Plans",Ministry of Ayush,Software,MedTech / BioTech / HealthTech
+25,SIH25025,E tongue for Dravya identification,Ministry of Ayush,Hardware,MedTech / BioTech / HealthTech
+26,SIH25026,Develop API code to integrate NAMASTE and or the International Classification of Diseases (ICD-11) via the Traditional Medicine Module 2 (TM2) into existing EMR systems that comply with Electronic Health Record (EHR) Standards for India.,Ministry of Ayush,Software,MedTech / BioTech / HealthTech
+27,SIH25027,"Develop a blockchain-based system for botanical traceability of Ayurvedic herbs, including geo-tagging from the point of collection (farmers/wild collectors) to the final Ayurvedic formulation label.",Ministry of Ayush,Software,Blockchain & Cybersecurity
+28,SIH25028,Smart Classroom & Timetable Scheduler,Government of Jharkhand,Software,Smart Education
+29,SIH25029,Authenticity Validator for Academia,Government of Jharkhand,Software,Smart Education
+30,SIH25030,Al-Based Crop Recommendation for Farmers,Government of Jharkhand,Software,"Agriculture, FoodTech & Rural Development"
+31,SIH25031,Crowdsourced Civic lssue Reporting and Resolution System,Government of Jharkhand,Software,Clean & Green Technology
+32,SIH25032,Development of a Smart Digital Platform to Promote Eco & Cultural Tourism in Jharkhand,Government of Jharkhand,Software,Travel & Tourism
+33,SIH25033,Al-Based Smart Allocation Engine for PM Internship Scheme,Ministry of Corporate Affairs,Software,Smart Automation
+34,SIH25034,Al-Based Internship Recommendation Engine for PM Internship Scheme,Ministry of Corporate Affairs,Software,Smart Education
+35,SIH25035,Sentiment analysis of comments received through E-consultation module,Ministry of Corporate Affairs,Software,Miscellaneous
+36,SIH25036,Development of Sensor for Detection Of Microplastics,Ministry of Earth Sciences (MoES),Hardware,Miscellaneous
+37,SIH25037,Development of a low-cost camera-based automated beach sand grain size mapping system,Ministry of Earth Sciences (MoES),Hardware,Miscellaneous
+38,SIH25038,Blockchain-Based Blue Carbon Registry and MRV System,Ministry of Earth Sciences (MoES),Software,Clean & Green Technology
+39,SIH25039,Integrated Platform for Crowdsourced Ocean Hazard Reporting and Social Media Analytics,Ministry of Earth Sciences (MoES),Software,Disaster Management
+40,SIH25040,FloatChat - AI-Powered Conversational Interface for ARGO Ocean Data Discovery and Visualization,Ministry of Earth Sciences (MoES),Software,Miscellaneous
+41,SIH25041,"AI-Driven Unified Data Platform for Oceanographic, Fisheries, and Molecular
+Biodiversity Insights",Ministry of Earth Sciences (MoES),Software,Renewable / Sustainable Energy
+42,SIH25042,Identifying Taxonomy and Assessing Biodiversity from eDNA Datasets,Ministry of Earth Sciences (MoES),Software,Miscellaneous
+43,SIH25043,Embedded Intelligent Microscopy System for Identification and Counting of Microscopic Marine Organisms,Ministry of Earth Sciences (MoES),Hardware,Smart Automation
+44,SIH25044,Al-Powered Crop Yield Prediction and Optimization,Government of Odisha,Software,"Agriculture, FoodTech & Rural Development"
+45,SIH25045,Blockchain-Based Supply Chain Transparency for Agricultural Produce,Government of Odisha,Software,"Agriculture, FoodTech & Rural Development"
+46,SIH25046,Smart Waste Segregation and Recycling System,Government of Odisha,Hardware,Clean & Green Technology
+47,SIH25047,Disaster Response Drone for Remote Areas,Government of Odisha,Hardware,Robotics and Drones
+48,SIH25048,Gamified Learning Platform for Rural Education,Government of Odisha,Software,Smart Education
+49,SIH25049,Al-Driven Public Health Chatbot for Disease Awareness,Government of Odisha,Software,MedTech / BioTech / HealthTech
+50,SIH25050,Smart Traffic Management Systern for Urban Congestion,Government of Odisha,Software,Transportation & Logistics
+51,SIH25051,Renewable Energy Monitoring System for Microgrids,Government of Odisha,Hardware,Renewable / Sustainable Energy
+52,SIH25052,AR-Based Cultural Heritage Preservation Platform,Government of Odisha,Software,Heritage & Culture
+53,SIH25053,Improved Onion storage technology for enhancing shelf life of onions,"Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",Hardware,"Agriculture, FoodTech & Rural Development"
+54,SIH25054,Automated High-Current Short-Circuit Test System for MCB to comply with IEC 60898-1:2015,"Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",Hardware,Smart Automation
+55,SIH25055,Automated Specimen Preparation System for testing of Cable samples as per IS 10810 and IS 7098.,"Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",Hardware,Miscellaneous
+56,SIH25056,To explore new/altermative assaying methods to the fire assay method for testing of gold jewellery and artefacts through non-destructive testing,"Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",Hardware,Miscellaneous
+57,SIH25057,Automated Compliance Checker for Legal Metrology Declarations on E-Commerce Platforms,"Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",Hardware,Miscellaneous
+58,SIH25058,Detection and Prevention of Tampering in Weighing and Measuring instruments,"Ministry of Consumer Affairs, Food & Public Distribution (MoCA,F&PD)",Hardware,Miscellaneous
+59,SIH25059,Enhancing Student Awareness on difference between Aadhaar linked and Direct Beneficiary Transfer(DBT) enabled Aadhaar seeded bank account.,Ministry of Social Justice & Empowerment (MoSJE),Software,Miscellaneous
+60,SIH25060,Real life solutions for Waste Management.,Ministry of Social Justice & Empowerment (MoSJE),Software,Clean & Green Technology
+61,SIH25061,Digitize and Showcase Monasteries of Sikkim for Tourism and Cultural Preservation,Government of Sikkim,Software,Travel & Tourism
+62,SIH25062,Implementation of Smart Agriculture for Efficient Cultivation in Hilly Regions,Government of Sikkim,Hardware,"Agriculture, FoodTech & Rural Development"
+63,SIH25063,Developing a cost effective solution for detecting the breakage of Low Voltage AC Distribution Over Head conductors,Government of Kerala,Hardware,Disaster Management
+64,SIH25064,Improving the Renewable Energy hosting capacity in Distribution Feeders improving the Power quality of Distribution network during high RE injection,Government of Kerala,Hardware,Renewable / Sustainable Energy
+65,SIH25065,Designing and development of an application for on spot assessment of Roof Top Rain water harvesting and artificial recharge potential and size of the RTRWH and AR.,Ministry of Jal Shakti (MoJS),Software,Smart Automation
+66,SIH25066,Development of an Al-driven ChatBOT for INGRES as a virtuall assistant,Ministry of Jal Shakti (MoJS),Software,Smart Automation
+67,SIH25067,Proposal for Design and development of application or Heavy Metal Pollution indices,Ministry of Jal Shakti (MoJS),Software,Miscellaneous
+68,SIH25068,Real time Groundwater resource evaluation using DWLR data,Ministry of Jal Shakti (MoJS),Software,Miscellaneous
+69,SIH25069,Al-Driven Life Cycle Assessment (LCA) Tool for Advancing Circulanty and Sustainability in Metallurgy and Mining,Ministry of Mines,Software,Miscellaneous
+70,SIH25070,Secure Data Wiping for Trustworthy IT Asset Recycling,Ministry of Mines,Software,Miscellaneous
+71,SIH25071,Al-Based Rockfall Prediction and Alert System for Open-Pit Mines,Ministry of Mines,Software,Disaster Management
+72,SIH25072,Design and Implementation of Solar-Powered Dewatering in Mining Operations.,Ministry of Mines,Hardware,Renewable / Sustainable Energy
+73,SIH25073,Al-Powered Mobile Platform for Democratizing Sports Talent Assessment,Ministry of Youth Affairs and Sports,Software,Fitness & Sports
+74,SIH25074,AI-Powered Personal Farming Assistant for Kerala Farmers,Government of Kerala,Software,"Agriculture, FoodTech & Rural Development"
+75,SIH25075,Gamified Platform to Promote Sustainable Farming Practices,Government of Kerala,Software,"Agriculture, FoodTech & Rural Development"
+76,SIH25076,AI-Based Farmer Query Support and Advisory System,Government of Kerala,Software,"Agriculture, FoodTech & Rural Development"
+77,SIH25077,A hardware that can detect and prevent unauthorized use of electric fences,Government of Kerala,Hardware,Smart Automation
+78,SIH25079,Software other than a circuit breaker that can be used to detect and turn off LT lines when the line breaks,Government of Kerala,Software,Disaster Management
+79,SIH25080,Document Overload at Kochi Metro Rail Limited (KMRL)-An automated solution,Government of Kerala,Software,Smart Automation
+80,SIH25081,AI-Driven Train Induction Planning & Scheduling for Kochi Metro Rail Limited (KMRL),Government of Kerala,Software,Smart Automation
+81,SIH25082,Development of a travel related software app that can be installed on mobile phones that could capture trip related information,Government of Kerala,Software,Transportation & Logistics
+82,SIH25083,Digital Health Record Management System for migrant workers in Kerala aligned with sustainable development goals.,Government of Kerala,Software,MedTech / BioTech / HealthTech
+83,SIH25084,Earthquake stabilised dialysis system for patient safety during seismic events.,Government of Kerala,Hardware,Disaster Management
+84,SIH25085,"Solution for NON-REVENUE LOSS IN WATER SUPPLY
+Solution to improve AWARENESS IN WATER CONSERVATION
+TREATMENT OF WASTE WATER AND REUSE FOR DOMESTIC PURPOSES",Government of Kerala,Hardware,Miscellaneous
+85,SIH25090,"GREY WATER MANAGEMENT AND REUSE WET LAND MANAGEMENT
+WATER CONSERVATION",Government of Kerala,Hardware,Clean & Green Technology
+86,SIH25091,AI-Based Timetable Generation System aligned with NEP 2020 for Multidisciplinary Education Structures,Government of Jammu and Kashmir,Software,Smart Automation
+87,SIH25092,Development of a Digital Mental Health and Psychological Support System for Students in Higher Education,Government of Jammu and Kashmir,Software,MedTech / BioTech / HealthTech
+88,SIH25093,Centralised Digital Platform for Comprehensive student activity record in HEIs,Government of Jammu and Kashmir,Software,Smart Education
+89,SIH25094,One-Stop Personalized Career & Education Advisor,Government of Jammu and Kashmir,Software,Smart Education
+90,SIH25095,"Research and redesign a sport equipment commonly found in sport industry and utilize Fusion software to reimagine its design. Students can use Fusion Features such as Generative Design, Topology Optimization, Additive Build etc. The redesigned component should showcase innovation, enhanced functionality, and improved efficiency, all while being optimized for 3D printing.",Autodesk,Hardware,Smart Education
+91,SIH25096,"• Students are supposed to use Fusion software to generate NC code with machine details & tool library for any industrial component.
+• Students should possess technical skills in areas such as CAD/CAM software, G-code programming, toolpath optimization, and machining fundamentals. Additionally, their project ideas should demonstrate a viable solution to a real-world problem, ensuring feasibility and practicality in implementation.",Autodesk,Hardware,Smart Education
+92,SIH25097,Research and develop a design on autonomous small precision focused machine for planting crops or weeding.,Autodesk,Software,Smart Education
+93,SIH25098,"Students are tasked with designing a 4-story commercial office building using Revit Architecture and  Revit Structure , ensuring effective integration between architectural and structural models in a BIM environment.(The size of the plot can be assumed by the students, all the dimensions wherever necessary can be assumed by students in mm units.)",Autodesk,Software,Smart Education
+94,SIH25099,"AI-powered monitoring of crop health, soil condition, and pest risks using multispectral/hyperspectral
+imaging and sensor data.",MathWorks India Pvt. Ltd.,Software,"Agriculture, FoodTech & Rural Development"
+95,SIH25100,"Accelerating High-Fidelity Road Network Modeling for Indian Traffic
+Simulations.",MathWorks India Pvt. Ltd.,Software,Transportation & Logistics
+96,SIH25101,Remote classroom for rural colleges,Government of Rajasthan,Software,Smart Education
+97,SIH25102,AI-based drop-out prediction and counseling system,Government of Rajasthan,Software,Smart Automation
+98,SIH25103,ERP-based Integrated Student Management system,Government of Rajasthan,Software,Smart Automation
+99,SIH25104,Language Agnostic Chatbot,Government of Rajasthan,Software,Smart Education
+100,SIH25105,Hybrid Renewable Energy Generation Solution,Government of Rajasthan,Software,Clean & Green Technology
+101,SIH25106,Internship/Industrial Training with Placement Opportunity,Government of Rajasthan,Software,Smart Education
+102,SIH25107,"Develop computer programs (in any language, preferably Python) to identify the design principles behind the Kolam designs and recreate the kolams.",AICTE,Software,Heritage & Culture
+103,SIH25108,"Development of AI-powered FRA Atlas and WebGIS-based Decision Support System (DSS) for Integrated Monitoring of Forest Rights Act (FRA) Implementation.
+ (States to be concentrated: Madhya Pradesh, Tripura , Odisha, Telangana)",Ministry of Tribal Affairs(MoTA),Software,Miscellaneous
+104,SIH25109,"Student Innovation: Swadeshi for Atmanirbhar Bharat - Agriculture, FoodTech & Rural Development",AICTE,Hardware,"Agriculture, FoodTech & Rural Development"
+105,SIH25110,Student Innovation: Swadeshi for Atmanirbhar Bharat - Blockchain & Cybersecurity,AICTE,Hardware,Blockchain & Cybersecurity
+106,SIH25111,Student Innovation: Swadeshi for Atmanirbhar Bharat - Clean & Green Technology,AICTE,Hardware,Clean & Green Technology
+107,SIH25112,Student Innovation: Swadeshi for Atmanirbhar Bharat - Fitness & Sports,AICTE,Hardware,Fitness & Sports
+108,SIH25113,Student Innovation: Swadeshi for Atmanirbhar Bharat - Heritage & Culture,AICTE,Hardware,Heritage & Culture
+109,SIH25114,Student Innovation: Swadeshi for Atmanirbhar Bharat - MedTech / BioTech / HealthTech,AICTE,Hardware,MedTech / BioTech / HealthTech
+110,SIH25115,Student Innovation: Swadeshi for Atmanirbhar Bharat - Miscellaneous,AICTE,Hardware,Miscellaneous
+111,SIH25116,Student Innovation: Swadeshi for Atmanirbhar Bharat - Renewable & Sustainable Energy,AICTE,Hardware,Renewable / Sustainable Energy
+112,SIH25117,Student Innovation: Swadeshi for Atmanirbhar Bharat - Robotics and Drones,AICTE,Hardware,Robotics and Drones
+113,SIH25118,Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Automation,AICTE,Hardware,Smart Automation
+114,SIH25119,Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Vehicles,AICTE,Hardware,Smart Vehicles
+115,SIH25120,Student Innovation: Swadeshi for Atmanirbhar Bharat - Travel & Tourism,AICTE,Hardware,Travel & Tourism
+116,SIH25121,Student Innovation: Swadeshi for Atmanirbhar Bharat - Transportation & Logistics,AICTE,Hardware,Transportation & Logistics
+117,SIH25122,Student Innovation: Swadeshi for Atmanirbhar Bharat - Disaster Management,AICTE,Hardware,Disaster Management
+118,SIH25123,Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Education,AICTE,Hardware,Smart Education
+119,SIH25124,Student Innovation: Swadeshi for Atmanirbhar Bharat - Toys & Games,AICTE,Hardware,Toys & Games
+120,SIH25125,Student Innovation: Swadeshi for Atmanirbhar Bharat - Space Technology,AICTE,Hardware,Space Technology
+121,SIH25126,"Student Innovation: Swadeshi for Atmanirbhar Bharat - Agriculture, FoodTech & Rural Development",AICTE,Software,"Agriculture, FoodTech & Rural Development"
+122,SIH25127,Student Innovation: Swadeshi for Atmanirbhar Bharat - Blockchain & Cybersecurity,AICTE,Software,Blockchain & Cybersecurity
+123,SIH25128,Student Innovation: Swadeshi for Atmanirbhar Bharat - Clean & Green Technology,AICTE,Software,Clean & Green Technology
+124,SIH25129,Student Innovation: Swadeshi for Atmanirbhar Bharat - Fitness & Sports,AICTE,Software,Fitness & Sports
+125,SIH25130,Student Innovation: Swadeshi for Atmanirbhar Bharat - Heritage & Culture,AICTE,Software,Heritage & Culture
+126,SIH25131,Student Innovation: Swadeshi for Atmanirbhar Bharat - MedTech / BioTech / HealthTech,AICTE,Software,MedTech / BioTech / HealthTech
+127,SIH25132,Student Innovation: Swadeshi for Atmanirbhar Bharat - Miscellaneous,AICTE,Software,Miscellaneous
+128,SIH25133,Student Innovation: Swadeshi for Atmanirbhar Bharat - Renewable & Sustainable Energy,AICTE,Software,Renewable / Sustainable Energy
+129,SIH25134,Student Innovation: Swadeshi for Atmanirbhar Bharat - Robotics and Drones,AICTE,Software,Robotics and Drones
+130,SIH25135,Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Automation,AICTE,Software,Smart Automation
+131,SIH25136,Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Vehicles,AICTE,Software,Smart Vehicles
+132,SIH25137,Student Innovation: Swadeshi for Atmanirbhar Bharat - Travel & Tourism,AICTE,Software,Travel & Tourism
+133,SIH25138,Student Innovation: Swadeshi for Atmanirbhar Bharat - Transportation & Logistics,AICTE,Software,Transportation & Logistics
+134,SIH25139,Student Innovation: Swadeshi for Atmanirbhar Bharat - Disaster Management,AICTE,Software,Disaster Management
+135,SIH25140,Student Innovation: Swadeshi for Atmanirbhar Bharat - Smart Education,AICTE,Software,Smart Education
+136,SIH25141,Student Innovation: Swadeshi for Atmanirbhar Bharat - Toys & Games,AICTE,Software,Toys & Games
+137,SIH25142,Student Innovation: Swadeshi for Atmanirbhar Bharat - Space Technology,AICTE,Software,Space Technology
+138,SIH25143,Real-time based pressure measurement device to optimize orthotic design and patient outcomes.,Ministry of Social Justice & Empowerment(MoSJE),Hardware,MedTech / BioTech / HealthTech
+139,SIH25144,Smart Foldable Aluminium Axillary Crutch with IoT Integration for Enhanced Mobility and Rehabilitation,Ministry of Social Justice & Empowerment(MoSJE),Hardware,MedTech / BioTech / HealthTech
+140,SIH25145,Development of a Smart Blind Stick for Enhanced Mobility and Safety of Visually Impaired Persons,Ministry of Social Justice & Empowerment(MoSJE),Hardware,MedTech / BioTech / HealthTech
+141,SIH25146,Development of an Affordable and Functional Upper Limb Prosthetic Terminal Device for Partial Hand Amputees,Ministry of Social Justice & Empowerment(MoSJE),Hardware,MedTech / BioTech / HealthTech
+142,SIH25147,Compact and Portable Soft Insert Contouring Device for 3D-Printed Prosthetic Sockets,Ministry of Social Justice & Empowerment(MoSJE),Hardware,MedTech / BioTech / HealthTech
+143,SIH25148,Dextra: switch-controlled wrist-hand orthosis for enhanced functional independence,Ministry of Social Justice & Empowerment(MoSJE),Hardware,MedTech / BioTech / HealthTech
+144,SIH25149,Loan Utilization Tracking via Mobile,Ministry of Social Justice & Empowerment(MoSJE),Software,Smart Automation
+145,SIH25150,"Beneficiary Credit Scoring with Income Verification Layer for
+Direct Digital Lending",Ministry of Social Justice & Empowerment(MoSJE),Software,Smart Automation
+146,SIH25151,"Identification of Infrastructure, Amenities, and Service Gaps in SC-Majority Villages for Adarsh Gram Declaration",Ministry of Social Justice & Empowerment(MoSJE),Software,Smart Automation
+147,SIH25152,"Digital Mechanism for Beneficiary Identification under Grant-
+in-Aid (GIA) Component",Ministry of Social Justice & Empowerment(MoSJE),Software,Smart Education
+148,SIH25153,"Mapping of Implementing and Executing Agencies across PM-
+AJAY Components",Ministry of Social Justice & Empowerment(MoSJE),Software,Smart Automation
+149,SIH25154,"Modalities for implementation of Direct Benefit Transfer (DBT) under
+Centrally Sponsored Scheme for effective implemenation of PCR Act and PoA Act.",Ministry of Social Justice & Empowerment(MoSJE),Software,Smart Automation
+150,SIH25155,Transliterations tool for street signs,AICTE,Software,Heritage & Culture
+151,SIH25156,Instruments in observational Astronomy,AICTE,Software,Heritage & Culture
+152,SIH25157,Identify the mudras in Bharatiya natya forms,AICTE,Software,Smart Education
+153,SIH25158,Chandas Identifier,AICTE,Software,Smart Education
+154,SIH25159,Real-Time AI/ML-Based Phishing Detection and Prevention System.,AICTE,Software,Blockchain & Cybersecurity
+155,SIH25160,AI-Driven Next-Generation Firewall for Dynamic Threat Detection and Zero Trust Implementation,AICTE,Software,Blockchain & Cybersecurity
+156,SIH25161,Mitigating National Security Risks Posed by Large Language Models (LLMs) in AI-Driven Malign Information Operations,AICTE,Software,Blockchain & Cybersecurity
+157,SIH25162,Automated Optical Inspection (AOI) based IC marking to identify fake marking,Bharat Electronics Limited(BEL),Software,Smart Automation
+158,SIH25163,Self-Healing Computing Elements,Bharat Electronics Limited(BEL),Software,Smart Automation
+159,SIH25164,Designing an Efficient Algorithm for Coordinated Swarm Engagement among Autonomous Drones aiming to neutralize an adversarial drone swarm.,Bharat Electronics Limited(BEL),Software,Robotics and Drones
+160,SIH25165,"Temple & Pilgrimage Crowd Management (Somnath, Dwarka, Ambaji, Pavagadh)",Government of Gujarat,Software,Heritage & Culture
+161,SIH25166,Smart Sabarmati Riverfront & Urban Water Bodies,Government of Gujarat,Hardware,Clean & Green Technology
+162,SIH25167,"AI and IoT Powered Intelligent System for Real Time Elephant Movement Detection
+and Prevention of Human-Elephant Conflict (HEC) in Chhattisgarh State",Government of Chhattisgarh,Hardware,Smart Automation
+163,SIH25168,Enhancing farmer productivity through innovative technology solutions,Ministry of Agriculture & Farmers Welfare (MoA&FW),Software,"Agriculture, FoodTech & Rural Development"
+164,SIH25169,LunaBot: Autonomous Navigation of Robot for Lunar Habitats,Indian Space Research Organisation (ISRO),Software,Space Technology
+165,SIH25170,Enhancing OpenAI’s GPT-OSS with Multimodal Vision Capabilities extensible to ISRO EO Data,Indian Space Research Organisation (ISRO),Software,Space Technology
+166,SIH25171,Optical-Guided Super-Resolution for Thermal IR Imagery,Indian Space Research Organisation (ISRO),Software,Space Technology
+167,SIH25172,Transformer based end-to-end Web Application Firewall (WAF) pipeline,Indian Space Research Organisation (ISRO),Software,Blockchain & Cybersecurity
+168,SIH25173,Conversational SIEM Assistant for Investigation and Automated Threat Reporting using NLP,Indian Space Research Organisation (ISRO),Software,Blockchain & Cybersecurity
+169,SIH25174,"Neural Net based Android Application for Real-Time Fish Catch Identification, Health, and Volume Estimation",Indian Space Research Organisation (ISRO),Software,Space Technology
+170,SIH25175,MAITRI : An AI Assistant for Psychological & Physical Well-Being of Astronauts,Indian Space Research Organisation (ISRO),Software,Space Technology
+171,SIH25176,To develop AI/ML based models to predict time-varying patterns of the error build up between uploaded and modelled values of both satellite clock and ephemeris parameters of navigation satellites,Indian Space Research Organisation (ISRO),Software,Space Technology
+172,SIH25177,Use of measurements from the mobile phones (low cost preferred) to provide a safe autonomous navigation on the roads,Indian Space Research Organisation (ISRO),Software,Smart Vehicles
+173,SIH25178,Short term forecast of gaseous air pollutants (ground-level O3 and NO2) using satellite and reanalysis data,Indian Space Research Organisation (ISRO),Software,Space Technology
+174,SIH25179,Quantum Secure Email Client Application,Indian Space Research Organisation (ISRO),Software,Blockchain & Cybersecurity
+175,SIH25180,"AI/ML based Auto Evaluation of R&D proposals received at NaCCER, CMPDI Ranchi",Ministry of Coal (MoC),Software,Smart Automation
+176,SIH25181,Intelligent Mobile Safety Companion for Mine Workers,Ministry of Coal (MoC),Software,Smart Education
+177,SIH25182,Smart PPE Compliance Monitoring and Reporting System for Underground Coal Mines,Ministry of Coal (MoC),Hardware,Smart Automation
+178,SIH25183,AI enabled cyber incident & safety web portal for defence.,Ministry of Defence (MoD),Software,Blockchain & Cybersecurity
+179,SIH25184,Secure closed group communication platform over exisiting public mobile communication networks for defence personnal and families.,Ministry of Defence (MoD),Software,Blockchain & Cybersecurity
+180,SIH25185,Al-Powered DPR Quality Assessment and Risk Prediction System for MDoNER,Ministry of Development of North Eastern Region (MoDoNER),Software,Smart Automation
+181,SIH25186,"Design of a Sustainable, Low-Cost Geocell Road System for Landslide-Prone Rural Areas in North East India",Ministry of Development of North Eastern Region (MoDoNER),Hardware,Disaster Management
+182,SIH25187,"Hot metal and Steel Ladle Tracking by auto capturing the
+Ladle numbers and display its location",Ministry of Steel (MoS),Hardware,Smart Automation
+183,SIH25188,"Torpedo Ladle Container Position feedback and subsequent
+control of over tilting based on TLC balance Hot metal",Ministry of Steel (MoS),Hardware,Smart Automation
+184,SIH25189,AI-Based Dynamic Contact Resistance Measurement (DCRM) Analysis for EHV Circuit Breakers,Ministry of Power (MoP),Software,Renewable / Sustainable Energy
+185,SIH25190,AI-Driven Frequency Response Analysis for Transformer Diagnostics via Unified Multi-Format Software,Ministry of Power (MoP),Software,Clean & Green Technology
+186,SIH25191,Development of AI/ML enabled Digital Twin for EHV 400/220 kV Substation,Ministry of Power (MoP),Software,Smart Automation
+187,SIH25192,Predicting Project Costs and Timeline,Ministry of Power (MoP),Software,Smart Automation
+188,SIH25193,"Forecasting materials demand with machine learning for supply chain planning, procurement, and inventory optimization.",Ministry of Power (MoP),Software,Smart Automation
+189,SIH25194,Intelligent Recommendation System for Personalized Individual Development Plans (IDPs),Ministry of Power (MoP),Software,Smart Automation
+190,SIH25195,Smart Helpdesk Ticketing Solution for IT Services,Ministry of Power (MoP),Software,Smart Automation
+191,SIH25196,Surveillance during extreme weather condition,Ministry of Home Affairs (MHA),Hardware,Miscellaneous
+192,SIH25197,Al and ML enabled video analysis and interpretation,Ministry of Home Affairs (MHA),Software,Miscellaneous
+193,SIH25198,AI-based UFDR (Universal Forensic Extraction Device Report) Analysis Tool,Ministry of Home Affairs (MHA),Software,Smart Automation
+194,SIH25199,AI-Powered Personalized Learning Path Generator,Ministry of Skill Development and Entrepreneurship (MSDE),Software,Smart Education
+195,SIH25200,Blockchain-Based Skill Credentialing System,Ministry of Skill Development and Entrepreneurship (MSDE),Software,Smart Education
+196,SIH25201,IoT & AI-Enabled Skill Training Equipment monitoring,Ministry of Skill Development and Entrepreneurship (MSDE),Software,Smart Education
+197,SIH25202,Micro-Credential Aggregator Platform,Ministry of Skill Development and Entrepreneurship (MSDE),Software,Miscellaneous
+198,SIH25203,"AI-Powered Multilingual Content Localization
+Engine for Skill Courses",Ministry of Skill Development and Entrepreneurship (MSDE),Software,Miscellaneous
+199,SIH25204,Robotic Floating Hyperspectral Radiometer Platform for Monitoring Chlorophyll and Plastic Pollution in Aquatic Environments,Ministry of Earth Sciences (MoES),Hardware,Smart Automation
+200,SIH25205,Cybersecurity Framework for Rural Digital Banking,Government of Odisha,Software,Blockchain & Cybersecurity
+201,SIH25206,"Application of EHS Simba drills for a safer, faster, and more efficient alternative to conventional pneumatic drilling in underground mining.",Ministry of Mines,Hardware,Miscellaneous
+202,SIH25207,Prashiskshan - An app for Academia Industry Interface,Government of Jammu and Kashmir,Software,Smart Education
+203,SIH25208,"Design and develop an Al/ML-based Decision Support System for optimizing rake formation strategies for SAIL, with the initial implementation focused on movements from Bokaro Steel Plant to CMO stockyards and customer locations.",Ministry of Steel (MoS),Software,Smart Automation
+204,SIH25209,Al-Enabled Logistics Optimizer for Cost-Optimal Vessel Scheduling and Port-Plant Linkage in Steel Supply Chain,Ministry of Steel (MoS),Software,Transportation & Logistics
+205,SIH25210,Efficient Energy use in Iron Ore Mining Operations,Ministry of Steel (MoS),Software,Miscellaneous
+206,SIH25211,"Development of a Virtual Reality (VR) Simulator for
+Training in Chemical Disaster Response",Ministry of Home Affairs (MHA),Hardware,Disaster Management
+207,SIH25212,"Structural Stability Assessment Tool for Collapsed
+Structures",Ministry of Home Affairs (MHA),Hardware,Disaster Management
+208,SIH25213,"Integrated Wearable Device for Real-Time
+Monitoring of Vital Parameters, Gas Exposure, and Fatigue",Ministry of Home Affairs (MHA),Hardware,Disaster Management
+209,SIH25214,"Development of Radar-Based Living Person
+Detection System for Use Under the Rubble",Ministry of Home Affairs (MHA),Hardware,Disaster Management
+210,SIH25215,Low-Cost Decentralized Smart Air Purification & Monitoring System for Delhi-NCR,AICTE,Hardware,Clean & Green Technology
+211,SIH25216,"AI-Driven Pollution Source Identification, Forecasting & Policy Dashboard for Delhi-NCR",AICTE,Software,Clean & Green Technology
+212,SIH25217,Cognitive Opportunistic LEO-PNT Receiver System,Ministry of Defence (MoD),Hardware,Space Technology
+213,SIH25218,Screening Tool for Early Detection of Neurological Conditions,Ministry of Science and Technology,Hardware,MedTech / BioTech / HealthTech
+214,SIH25219,Mobile-based EHR Companion for ASHA Workers in Low-Internet Areas,Ministry of Science and Technology,Software,MedTech / BioTech / HealthTech
+215,SIH25220,Digital Contact Tracing and Screening Tool for MDR Pathogens in Hospitals,Ministry of Science and Technology,Software,MedTech / BioTech / HealthTech
+216,SIH25221,VR + Eye-Tracking Solution to Capture Customer Reactions for EV Product Design,Ministry of Science and Technology,Hardware,Smart Vehicles
+217,SIH25222,Digital Twin for CO₂ Capture in Urban Settings,Ministry of Science and Technology,Software,Clean & Green Technology
+218,SIH25223,Rare-Earth-Free High-Efficiency Motors,Ministry of Science and Technology,Hardware,Clean & Green Technology
+219,SIH25224,Stealth Coating for Defense Assets,Ministry of Science and Technology,Hardware,Robotics and Drones
+220,SIH25225,Low-Cost Hydrogen Storage Cylinder,Ministry of Science and Technology,Hardware,Clean & Green Technology
+221,SIH25226,AI Tool for Early-Stage Dementia Detection,Ministry of Science and Technology,Software,MedTech / BioTech / HealthTech
+222,SIH25227,Cloudburst Early Warning and Alarm System,Ministry of Science and Technology,Hardware,Disaster Management
+223,SIH25228,Cryptocurrency address collection and categorization system,National Technical Research Organisation (NTRO),Software,Blockchain & Cybersecurity
+224,SIH25229,Identification of URL based attacks from IP data,National Technical Research Organisation (NTRO),Software,Blockchain & Cybersecurity
+225,SIH25230,Identification and protection of Virtual Network Computing (VNC) based data exfiltration attacks.,National Technical Research Organisation (NTRO),Software,Blockchain & Cybersecurity
+226,SIH25231,"Design and build a multimodel Retrieval-Augmented Generation (RAG) system leveraging a Large Language Model (LLM) for OFFLINE mode that can ingest, index, and query diverse data formats such as DOC, PDF, Images and voice recordings within a unified semantic retrieval framework",National Technical Research Organisation (NTRO),Software,Smart Automation
+227,SIH25232,Detection of Open Crust Mining Activity and 3D visualization,National Technical Research Organisation (NTRO),Software,Smart Automation
+228,SIH25233,Automated Vulnerability Assessment and Penetration Testing tool for CCTV cameras & DVRs,National Technical Research Organisation (NTRO),Software,Smart Automation
+229,SIH25234,Centralized Vulnerability Detection and Intelligent Query Interface,National Technical Research Organisation (NTRO),Software,Smart Automation
+230,SIH25235,Portable log analysis tool for isolated network.,National Technical Research Organisation (NTRO),Software,Smart Automation
+231,SIH25236,Application software to obfuscate the object file using Low Level Virtual Machine (LLVM),National Technical Research Organisation (NTRO),Software,Blockchain & Cybersecurity
+232,SIH25237,Multi-Platform System Hardening Tool,National Technical Research Organisation (NTRO),Software,Blockchain & Cybersecurity
+233,SIH25238,"Development of Threat rules in ELK Stack (Elasticsearch, Logstash, and Kibana) for detecting Advanced Persistent Threats (APTs).",National Technical Research Organisation (NTRO),Software,Blockchain & Cybersecurity
+234,SIH25239,AI/ML-Based Identification of Cryptographic Primitives and Protocols in Multi-Architecture Firmware Binaries,National Technical Research Organisation (NTRO),Software,Blockchain & Cybersecurity
+235,SIH25240,AI/ML based text-to-text machine translation from Nepalese and Sinhalese to English,National Technical Research Organisation (NTRO),Software,Heritage & Culture
+236,SIH25241,Empowering Gram Panchayats to manage daily Operation & Maintenance (O&M) of Rural Piped Water Supply Systems using low-cost digital tools for routine monitoring.,Ministry of Jal Shakti (MoJS),Software,Clean & Green Technology
+237,SIH25242,"Deep learning based ALM (Audio Language Model), which Listen, Think, and Understand the speech and non-speech
+Together.",Ministry of Defence (MoD),Software,Smart Automation
+238,SIH25243,"AI-Based Underwater Image Enhancement System
+for Increased Maritime Security.",Ministry of Defence (MoD),Software,Smart Automation
+239,SIH25244,"User and Entity Behaviour Analytics (UEBA) for
+internal threat identification",Ministry of Defence (MoD),Software,Blockchain & Cybersecurity
+240,SIH25245,"Automated Comprehensive Technology
+Intelligence and Forecasting Platform",Ministry of Defence (MoD),Software,Smart Automation
+241,SIH25246,Develop a real-time closed captioning solution with simplified captions in multiple Indian languages for accessibility and inclusivity of Deaf and hard-of-hearing individuals.,Ministry of Social Justice & Empowerment(MoSJE),Software,Miscellaneous
+242,SIH25247,Sign Language Capture and Illustration System with Sensor Integration,Ministry of Social Justice & Empowerment(MoSJE),Hardware,Miscellaneous
+243,SIH25248,Development of a mobile application for secure water level data collection from rivers using image processing.,Ministry of Jal Shakti (MoJS),Software,Miscellaneous
+244,SIH25249,Development of a floating sensor based system for automatic reading and transmission of water levels in the rivers.,Ministry of Jal Shakti (MoJS),Hardware,Disaster Management
+245,SIH25250,"Government offices often suffer from low levels of 
+productivity at the organizational, team and individual levels,
+but there are no online tools to set goals/ objectives, define
+and benchmark success parameters, track progress and
+calculate productivity levels at the aforesaid 3 levels. To
+address this management gap and improve productivity and
+employee engagement in government offices a suitable
+online tool/ module should be developed under the e-Office platform.",Ministry of Jal Shakti (MoJS),Software,Miscellaneous
+246,SIH25251,Namami Gange Smart River Water Quality Surveillance Sampling System with UAVs,Ministry of Jal Shakti (MoJS),Hardware,Robotics and Drones
+247,SIH25252,Unified Education Interface,Ministry of Education (MoE),Software,Smart Education
+248,SIH25253,"AI based analysis and performance indicators based on historical data for academic
+institutions approval processes at UGC and AICTE.",Ministry of Education (MoE),Software,Smart Education
+249,SIH25254,"Retrieval of data from large databases of regulations, policies, projects, rules, schemes
+of higher education department.",Ministry of Education (MoE),Software,Smart Education
+250,SIH25255,Hand held Radio set having Satellite Personal Tracking System.,Ministry of Home Affairs (MHA),Hardware,Miscellaneous
+251,SIH25256,Portable Indigenous Anti Drone Solution to counter threats from enemy aerial objects,Ministry of Home Affairs (MHA),Hardware,Robotics and Drones
+252,SIH25257,"Development of a Predictive Analytics Framework for Cybercrime Complaints to Forecast Likely Cash Withdrawal Locations in Advance, Enabling Generation of Actionable Intelligence for Timely and Proactive Cybercrime Intervention.",Ministry of Home Affairs (MHA),Software,Blockchain & Cybersecurity
+253,SIH25258,Real-Time Monitoring System for Disaster Management Trainings,Ministry of Home Affairs (MHA),Software,Disaster Management
